@@ -1,0 +1,378 @@
+{
+    "Environment":  {
+                        "Date":  "2026-11-18 07:31",
+                        "Cpu":  "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+                        "Cores":  "4 コア / 8 スレッド",
+                        "RamGB":  15.6,
+                        "Os":  "Microsoft Windows 11 Pro (build 26200)",
+                        "WebView2":  "157.0.4341.46",
+                        "DotNet":  "Microsoft.WindowsDesktop.App 10.0.0",
+                        "Doc":  "sample.md (1.2 KB)",
+                        "Runs":  10,
+                        "BurstRuns":  5
+                    },
+    "Timings":  [
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  1,
+                        "ReadyMs":  806,
+                        "WindowMs":  211
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  2,
+                        "ReadyMs":  799,
+                        "WindowMs":  226
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  3,
+                        "ReadyMs":  808,
+                        "WindowMs":  221
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  4,
+                        "ReadyMs":  671,
+                        "WindowMs":  211
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  5,
+                        "ReadyMs":  791,
+                        "WindowMs":  211
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  6,
+                        "ReadyMs":  821,
+                        "WindowMs":  211
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  7,
+                        "ReadyMs":  806,
+                        "WindowMs":  215
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  8,
+                        "ReadyMs":  813,
+                        "WindowMs":  209
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  9,
+                        "ReadyMs":  810,
+                        "WindowMs":  210
+                    },
+                    {
+                        "Scenario":  "v1-cold",
+                        "Edition":  "v1",
+                        "Run":  10,
+                        "ReadyMs":  854,
+                        "WindowMs":  220
+                    },
+                    {
+                        "Scenario":  "v1-second",
+                        "Edition":  "v1",
+                        "Run":  1,
+                        "ReadyMs":  508,
+                        "WindowMs":  211
+                    },
+                    {
+                        "Scenario":  "v1-second",
+                        "Edition":  "v1",
+                        "Run":  2,
+                        "ReadyMs":  503,
+                        "WindowMs":  213
+                    },
+                    {
+                        "Scenario":  "v1-second",
+                        "Edition":  "v1",
+                        "Run":  3,
+                        "ReadyMs":  383,
+                        "WindowMs":  202
+                    },
+                    {
+                        "Scenario":  "v1-second",
+                        "Edition":  "v1",
+                        "Run":  4,
+                        "ReadyMs":  353,
+                        "WindowMs":  201
+                    },
+                    {
+                        "Scenario":  "v1-second",
+                        "Edition":  "v1",
+                        "Run":  5,
+                        "ReadyMs":  475,
+                        "WindowMs":  199
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  1,
+                        "ReadyMs":  723,
+                        "WindowMs":  226
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  2,
+                        "ReadyMs":  837,
+                        "WindowMs":  218
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  3,
+                        "ReadyMs":  848,
+                        "WindowMs":  245
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  4,
+                        "ReadyMs":  1017,
+                        "WindowMs":  234
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  5,
+                        "ReadyMs":  835,
+                        "WindowMs":  218
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  6,
+                        "ReadyMs":  754,
+                        "WindowMs":  244
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  7,
+                        "ReadyMs":  1002,
+                        "WindowMs":  235
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  8,
+                        "ReadyMs":  903,
+                        "WindowMs":  226
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  9,
+                        "ReadyMs":  1113,
+                        "WindowMs":  296
+                    },
+                    {
+                        "Scenario":  "v2-cold",
+                        "Edition":  "v2",
+                        "Run":  10,
+                        "ReadyMs":  994,
+                        "WindowMs":  244
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  1,
+                        "ReadyMs":  217,
+                        "WindowMs":  218
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  2,
+                        "ReadyMs":  200,
+                        "WindowMs":  202
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  3,
+                        "ReadyMs":  162,
+                        "WindowMs":  163
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  4,
+                        "ReadyMs":  192,
+                        "WindowMs":  193
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  5,
+                        "ReadyMs":  205,
+                        "WindowMs":  206
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  6,
+                        "ReadyMs":  181,
+                        "WindowMs":  182
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  7,
+                        "ReadyMs":  176,
+                        "WindowMs":  178
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  8,
+                        "ReadyMs":  202,
+                        "WindowMs":  204
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  9,
+                        "ReadyMs":  166,
+                        "WindowMs":  168
+                    },
+                    {
+                        "Scenario":  "v2-warm",
+                        "Edition":  "v2",
+                        "Run":  10,
+                        "ReadyMs":  167,
+                        "WindowMs":  170
+                    },
+                    {
+                        "Scenario":  "v2-burst",
+                        "Edition":  "v2",
+                        "Run":  1,
+                        "ReadyMs":  654,
+                        "WindowMs":  175
+                    },
+                    {
+                        "Scenario":  "v2-burst",
+                        "Edition":  "v2",
+                        "Run":  2,
+                        "ReadyMs":  486,
+                        "WindowMs":  135
+                    },
+                    {
+                        "Scenario":  "v2-burst",
+                        "Edition":  "v2",
+                        "Run":  3,
+                        "ReadyMs":  526,
+                        "WindowMs":  154
+                    },
+                    {
+                        "Scenario":  "v2-burst",
+                        "Edition":  "v2",
+                        "Run":  4,
+                        "ReadyMs":  486,
+                        "WindowMs":  139
+                    },
+                    {
+                        "Scenario":  "v2-burst",
+                        "Edition":  "v2",
+                        "Run":  5,
+                        "ReadyMs":  515,
+                        "WindowMs":  155
+                    }
+                ],
+    "Memory":  [
+                   {
+                       "AppProcs":  0,
+                       "WebViewProcs":  0,
+                       "AppPrivMB":  0,
+                       "WebViewPrivMB":  0,
+                       "TotalPrivMB":  0,
+                       "TotalWsMB":  0,
+                       "State":  "idle",
+                       "Edition":  "v1"
+                   },
+                   {
+                       "AppProcs":  1,
+                       "WebViewProcs":  6,
+                       "AppPrivMB":  14.9,
+                       "WebViewPrivMB":  177.1,
+                       "TotalPrivMB":  192,
+                       "TotalWsMB":  429.2,
+                       "State":  "win1",
+                       "Edition":  "v1"
+                   },
+                   {
+                       "AppProcs":  5,
+                       "WebViewProcs":  10,
+                       "AppPrivMB":  72.8,
+                       "WebViewPrivMB":  360.3,
+                       "TotalPrivMB":  433.1,
+                       "TotalWsMB":  1025.5,
+                       "State":  "win5",
+                       "Edition":  "v1"
+                   },
+                   {
+                       "AppProcs":  0,
+                       "WebViewProcs":  0,
+                       "AppPrivMB":  0,
+                       "WebViewPrivMB":  0,
+                       "TotalPrivMB":  0,
+                       "TotalWsMB":  0,
+                       "State":  "closed",
+                       "Edition":  "v1"
+                   },
+                   {
+                       "AppProcs":  1,
+                       "WebViewProcs":  6,
+                       "AppPrivMB":  12.3,
+                       "WebViewPrivMB":  121.1,
+                       "TotalPrivMB":  133.4,
+                       "TotalWsMB":  296.2,
+                       "State":  "idle",
+                       "Edition":  "v2"
+                   },
+                   {
+                       "AppProcs":  1,
+                       "WebViewProcs":  7,
+                       "AppPrivMB":  19,
+                       "WebViewPrivMB":  196.6,
+                       "TotalPrivMB":  215.6,
+                       "TotalWsMB":  444.29999999999995,
+                       "State":  "win1",
+                       "Edition":  "v2"
+                   },
+                   {
+                       "AppProcs":  1,
+                       "WebViewProcs":  11,
+                       "AppPrivMB":  22.7,
+                       "WebViewPrivMB":  382.6,
+                       "TotalPrivMB":  405.3,
+                       "TotalWsMB":  790.6,
+                       "State":  "win5",
+                       "Edition":  "v2"
+                   },
+                   {
+                       "AppProcs":  1,
+                       "WebViewProcs":  6,
+                       "AppPrivMB":  22,
+                       "WebViewPrivMB":  191.4,
+                       "TotalPrivMB":  213.4,
+                       "TotalWsMB":  415.09999999999997,
+                       "State":  "closed",
+                       "Edition":  "v2"
+                   }
+               ]
+}

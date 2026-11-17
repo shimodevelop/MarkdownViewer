@@ -1,0 +1,35 @@
+<!-- 両エディション (Standalone / Resident) 共通のビルド設定とソース -->
+<Project>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>MarkdownViewer</RootNamespace>
+    <ApplicationIcon>$(MSBuildThisFileDirectory)Resources\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Product>Markdown Viewer</Product>
+
+    <!-- 起動高速化 -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TieredPGO>true</TieredPGO>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- WebView2 パッケージ同梱の WPF 用 DLL による無害な競合警告 -->
+    <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)*.cs" Link="Shared\%(Filename)%(Extension)" />
+    <!-- CSS / JS / HTML / アイコンはすべて exe に埋め込む (完全オフライン) -->
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Resources\*" LogicalName="%(Filename)%(Extension)" Link="Resources\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Markdig" Version="1.5.1" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+  </ItemGroup>
+
+</Project>

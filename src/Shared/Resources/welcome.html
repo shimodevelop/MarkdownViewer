@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Markdown Viewer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/__app__/style.css">
+<script src="/__app__/viewer.js" defer></script>
+</head>
+<body>
+<article class="markdown-body">
+<h1>Markdown Viewer</h1>
+<p>Markdown ファイル (<code>.md</code>) をこのウィンドウに<strong>ドラッグ＆ドロップ</strong>するか、<kbd>Ctrl</kbd>+<kbd>O</kbd> で開いてください。</p>
+<h2>ショートカット</h2>
+<table>
+<thead><tr><th>キー</th><th>動作</th></tr></thead>
+<tbody>
+<tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>ファイルを開く</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>ページ内検索</td></tr>
+<tr><td><kbd>F5</kbd></td><td>再読み込み (ファイル変更時は自動更新)</td></tr>
+<tr><td><kbd>Alt</kbd>+<kbd>←</kbd> / <kbd>Alt</kbd>+<kbd>→</kbd></td><td>戻る / 進む</td></tr>
+<tr><td><kbd>Ctrl</kbd>+ホイール / <kbd>Ctrl</kbd>+<kbd>0</kbd></td><td>拡大縮小 / リセット</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td><td>印刷 (PDF 保存も可)</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>E</kbd></td><td>エクスプローラーでファイルの場所を開く</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>W</kbd></td><td>閉じる</td></tr>
+</tbody>
+</table>
+<h2>ファイルの関連付け</h2>
+<p>コマンドプロンプトで <code>MarkdownViewer.exe --register</code> を実行すると <code>.md</code> ファイルに関連付けられます。解除は <code>--unregister</code> です。</p>
+</article>
+</body>
+</html>

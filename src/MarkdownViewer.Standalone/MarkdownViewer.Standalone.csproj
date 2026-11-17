@@ -1,0 +1,11 @@
+<!-- v1: 単独起動版 (Standalone) — 1 ファイル = 1 プロセス、常駐なし -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\Shared\Shared.props" />
+
+  <PropertyGroup>
+    <AssemblyName>MarkdownViewerStandalone</AssemblyName>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>
