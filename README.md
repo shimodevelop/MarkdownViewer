@@ -21,6 +21,7 @@ Windows 用の高速・完全オフライン Markdown ビューア。
 | 待機中メモリ | 0 MB | 約 133 MB |
 
 性能・メモリの詳しい比較は **[docs/benchmark.md](docs/benchmark.md)** を参照してください。
+Mermaid / PlantUML 対応の検討結果は [docs/diagram-support.md](docs/diagram-support.md) にあります (未実装)。
 2 つは exe 名・データフォルダ・WebView2 キャッシュ・関連付け名がすべて別なので、同時にインストールして比較できます。
 Markdown 変換・CSS・関連付けなどの共通コードは `src/Shared` にあり、両方が同じものを使います。
 
@@ -116,6 +117,7 @@ bench/
   make-report.ps1               結果 JSON からドキュメントだけ再生成
   results/                      計測結果 (JSON)
 docs/benchmark.md               性能・メモリ比較 (自動生成)
+docs/diagram-support.md         Mermaid / PlantUML 対応の検討メモ
 tools/make-icon.ps1             アイコン生成スクリプト
 ```
 
