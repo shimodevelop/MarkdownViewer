@@ -6,6 +6,9 @@
 *.sln text eol=crlf
 *.csproj text eol=crlf
 *.props text eol=crlf
+*.cmd text eol=crlf
+packaging/README.txt text eol=crlf
+packaging/licenses/** -diff linguist-vendored
 
 # バイナリ
 *.ico binary
