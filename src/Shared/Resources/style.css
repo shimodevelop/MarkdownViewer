@@ -155,7 +155,37 @@ details summary { cursor: pointer; }
 h1:hover .heading-link, h2:hover .heading-link, h3:hover .heading-link,
 h4:hover .heading-link, h5:hover .heading-link, h6:hover .heading-link { opacity: .6; }
 
+/* 戻る／進むボタン (viewer.js が追加) */
+.mdv-nav {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: flex;
+  gap: 6px;
+}
+.mdv-nav[hidden], .mdv-nav button[hidden] { display: none; }
+.mdv-nav button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--bg-muted);
+  color: var(--fg);
+  font: 600 17px/1 "Segoe UI", sans-serif;
+  cursor: pointer;
+  opacity: .9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .15);
+}
+.mdv-nav button:hover { opacity: 1; background: var(--bg); border-color: var(--link); color: var(--link); }
+.mdv-nav button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.mdv-nav button:disabled { opacity: .35; cursor: default; border-color: var(--border); color: var(--fg); background: var(--bg-muted); }
+/* ウィンドウが狭いときは、ボタンが見出しに重ならないよう本文を下げる */
+@media (max-width: 1100px) { .markdown-body { padding-top: 56px; } }
+
 @media print {
+  .mdv-nav { display: none; }
   .markdown-body { max-width: none; padding: 0; }
   .heading-link { display: none; }
   pre, blockquote, table, img { page-break-inside: avoid; }

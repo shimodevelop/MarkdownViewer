@@ -60,14 +60,14 @@ internal sealed class MarkdownRenderer
         sb.Append("<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">");
         sb.Append("<title>").Append(WebUtility.HtmlEncode(title)).Append("</title>");
         sb.Append("<link rel=\"icon\" href=\"data:,\">");
-        sb.Append("<link rel=\"stylesheet\" href=\"/__app__/style.css\">");
+        sb.Append("<link rel=\"stylesheet\" href=\"").Append(AppResources.Url("style.css")).Append("\">");
         if (hasCode)
         {
-            sb.Append("<link rel=\"stylesheet\" href=\"/__app__/hl-light.css\" media=\"(prefers-color-scheme: light)\">");
-            sb.Append("<link rel=\"stylesheet\" href=\"/__app__/hl-dark.css\" media=\"(prefers-color-scheme: dark)\">");
-            sb.Append("<script src=\"/__app__/highlight.min.js\" defer></script>");
+            sb.Append("<link rel=\"stylesheet\" href=\"").Append(AppResources.Url("hl-light.css")).Append("\" media=\"(prefers-color-scheme: light)\">");
+            sb.Append("<link rel=\"stylesheet\" href=\"").Append(AppResources.Url("hl-dark.css")).Append("\" media=\"(prefers-color-scheme: dark)\">");
+            sb.Append("<script src=\"").Append(AppResources.Url("highlight.min.js")).Append("\" defer></script>");
         }
-        sb.Append("<script src=\"/__app__/viewer.js\" defer></script>");
+        sb.Append("<script src=\"").Append(AppResources.Url("viewer.js")).Append("\" defer></script>");
         sb.Append("</head><body><article class=\"markdown-body\">");
         sb.Append(body);
         sb.Append("</article></body></html>");

@@ -136,7 +136,10 @@ internal sealed class MainForm : Form
             // ベンチマーク用: ウィンドウは既に出ているので、DOM 構築完了 = 内容が表示された時点
             Log.Write("DOMContentLoaded");
             Log.Write("READY");
+            SendNavState();
         };
+        // ページ内リンク (#見出し) の移動では DOMContentLoaded が来ないので、履歴の変化でも通知する
+        core.HistoryChanged += (_, _) => SendNavState();
         core.NavigationCompleted += (_, a) =>
             Log.Write($"NavigationCompleted ok={a.IsSuccess} status={a.WebErrorStatus} http={a.HttpStatusCode}");
 
@@ -155,6 +158,23 @@ internal sealed class MainForm : Form
             path = readme;
         }
         _web.CoreWebView2?.Navigate(PathMap.ToUrl(path));
+    }
+
+    /// <summary>戻る／進むボタンの状態をページ (viewer.js) に知らせる。</summary>
+    private void SendNavState()
+    {
+        var core = _web.CoreWebView2;
+        if (core == null) return;
+        try
+        {
+            var state = $"nav:{(core.CanGoBack ? 1 : 0)}{(core.CanGoForward ? 1 : 0)}";
+            Log.Write("NavState " + state + " " + core.Source);
+            core.PostWebMessageAsString(state);
+        }
+        catch
+        {
+            // ページ遷移中などで送れない場合は次の通知で反映される
+        }
     }
 
     private static string? FindIndex(string dir)
@@ -253,7 +273,7 @@ internal sealed class MainForm : Form
             if (PathMap.IsAppResource(uri))
             {
                 var name = uri.AbsolutePath[PathMap.AppPrefix.Length..];
-                var stream = typeof(MainForm).Assembly.GetManifestResourceStream(name);
+                var stream = AppResources.Open(name);
                 e.Response = stream == null
                     ? NotFound(env, uri)
                     : Respond(env, 200, "OK", stream, MimeOf(name), isHtml: name.EndsWith(".html", StringComparison.OrdinalIgnoreCase), cache: true);
